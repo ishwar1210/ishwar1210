@@ -5,13 +5,13 @@
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/ishwar1210)
 - 📝 I regularly write on [Twitter](https://x.com/ishwarkhairnar0)
 - 💬 Ask me about **Python, Web Design, Mysql**
-- 📫 How to reach me: **sanketkhairnar390@gmail.com**
+- 📫 How to reach me: **ishwarkhairnarr@gmail.com**
 - 📄 My Resume: [Click here]()
 - ⚡ Fun fact: **I love meeting new people & socialising**<br>
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://instagram.com/mr_sanket_khairnar_04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/ishwar-khairnar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ishwarkhairnar0) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ishwarkhairnar389@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://instagram.com/mr_sanket_khairnar_04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/ishwar-khairnar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ishwarkhairnar0) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ishwarkhairnarr@gmail.com) 
  [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishwar1210)
 
 # 💻 Tech Stack:
